@@ -1,0 +1,22 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--white);
+}
+
+.main-layout {
+  flex: 1;
+  margin-right: 280px;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .main-layout {
+    margin-right: 0;
+  }
+}
